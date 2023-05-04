@@ -7,6 +7,15 @@ Documentation will follow along here.
 
 The solution is currently composed of 6 individual projects, two of them in a Core solution folder. Below is a brief description of each project with a link to a more in-depth description and details.
 
-## Projects
-### API
+## API
 [API Project Details](https://github.com/Tech-With-Christian/Dotnet-CRUD-Api/wiki/API)
+
+## Infrastructure
+
+## Data
+
+## DTO
+
+## Core
+### Application
+### Domain
