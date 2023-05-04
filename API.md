@@ -1,4 +1,4 @@
-# API
+# Sections
 
 The API project is the one responsible for loading configuration files and registering all services by calling the infrastructure project. This project got the following:
 
